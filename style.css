@@ -177,7 +177,10 @@ button { cursor: pointer; font-family: var(--font); border: none; background: no
   object-position: center center;
   z-index: 0;
   opacity: 1;
-  /* Sin transition — swap instantáneo para evitar flash */
+  filter: url(#sharpen) brightness(0.72) saturate(1.15) contrast(1.1);
+  transform: translateZ(0);
+  will-change: transform;
+  backface-visibility: hidden;
 }
 
 
@@ -187,11 +190,103 @@ button { cursor: pointer; font-family: var(--font); border: none; background: no
   z-index: 1;
   background: linear-gradient(
     180deg,
-    rgba(220,242,248,0.15) 0%,
-    rgba(220,242,248,0.05) 40%,
-    rgba(220,242,248,0.20) 100%
+    rgba(220,242,248,0.04) 0%,
+    rgba(220,242,248,0.01) 40%,
+    rgba(220,242,248,0.04) 100%
   );
   pointer-events: none;
+}
+
+/* Vignette igual al de bienvenida */
+.hero-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    radial-gradient(ellipse 70% 65% at 50% 50%,
+      rgba(2, 8, 20, 0.30) 0%,
+      rgba(2, 8, 20, 0.62) 100%
+    );
+  pointer-events: none;
+}
+
+/* Barrido de luz diagonal animado */
+.hero-sweep {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero-sweep::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -80%;
+  width: 40%;
+  height: 200%;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(0, 221, 208, 0.06) 45%,
+    rgba(0, 221, 208, 0.10) 50%,
+    rgba(0, 221, 208, 0.06) 55%,
+    transparent 100%
+  );
+  animation: heroSweep 6s ease-in-out infinite;
+  will-change: transform;
+  transform: skewX(-15deg) translateZ(0);
+}
+
+@keyframes heroSweep {
+  0%   { left: -80%; opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { left: 140%; opacity: 0; }
+}
+
+/* Glow teal en borde izquierdo */
+.hero-glow-left {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 220px;
+  z-index: 2;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 197, 181, 0.18) 0%,
+    transparent 100%
+  );
+  pointer-events: none;
+  animation: glowPulse 4s ease-in-out infinite;
+  will-change: opacity;
+  transform: translateZ(0);
+}
+
+/* Glow teal en borde derecho */
+.hero-glow-right {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 220px;
+  z-index: 2;
+  background: linear-gradient(
+    270deg,
+    rgba(0, 197, 181, 0.18) 0%,
+    transparent 100%
+  );
+  pointer-events: none;
+  animation: glowPulse 4s ease-in-out infinite 2s;
+  will-change: opacity;
+  transform: translateZ(0);
+}
+
+@keyframes glowPulse {
+  0%, 100% { opacity: 0.6; }
+  50%       { opacity: 1; }
 }
 
 /* ─── Left Badge ─── */
@@ -360,27 +455,6 @@ button { cursor: pointer; font-family: var(--font); border: none; background: no
   background: rgba(255,255,255,1);
   border-color: var(--teal);
   transform: translateY(-2px);
-}
-
-/* ─── Holo ─── */
-.hero-holo {
-  position: absolute;
-  bottom: 80px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 6;
-  width: clamp(60px, 8vw, 100px);
-  animation: holoPulse 3s ease-in-out infinite;
-}
-
-.hero-holo img {
-  width: 100%;
-  height: auto;
-}
-
-@keyframes holoPulse {
-  0%, 100% { opacity: 0.8; transform: translateX(-50%) scale(1); }
-  50% { opacity: 1; transform: translateX(-50%) scale(1.05); }
 }
 
 /* ─── Scroll hint ─── */
@@ -1190,8 +1264,7 @@ button { cursor: pointer; font-family: var(--font); border: none; background: no
   height: 100%;
   object-fit: cover;
   object-position: center center;
-  /* Sin blur — dientes en HD */
-  filter: brightness(0.55) saturate(1.1) contrast(1.05);
+  filter: url(#sharpen) brightness(0.72) saturate(1.15) contrast(1.1);
   z-index: 0;
 }
 
@@ -1201,10 +1274,9 @@ button { cursor: pointer; font-family: var(--font); border: none; background: no
   inset: 0;
   z-index: 1;
   background:
-    /* Oscurecer bordes, dejar centro más claro para los dientes */
     radial-gradient(ellipse 70% 65% at 50% 50%,
-      rgba(2, 8, 20, 0.42) 0%,
-      rgba(2, 8, 20, 0.72) 100%
+      rgba(2, 8, 20, 0.30) 0%,
+      rgba(2, 8, 20, 0.62) 100%
     );
 }
 

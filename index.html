@@ -8,6 +8,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <!-- Filtro SVG de nitidez para los videos -->
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <filter id="sharpen">
+        <feConvolveMatrix order="3" kernelMatrix="0 -0.6 0  -0.6 4.4 -0.6  0 -0.6 0" preserveAlpha="true"/>
+      </filter>
+    </defs>
+  </svg>
 </head>
 <body>
 
@@ -17,8 +25,9 @@
   <div id="ws" class="ws" role="dialog" aria-modal="true" aria-label="Bienvenida Clínica Dental">
 
     <!-- Video real de dientes, borroso como fondo -->
-    <video class="ws-video" autoplay muted loop playsinline>
-      <source src="assets/video/dientes.mp4" type="video/mp4">
+    <video class="ws-video" autoplay muted loop playsinline preload="auto">
+      <source src="assets/video/final_hq.mp4" type="video/mp4">
+      <source src="assets/video/final.mp4" type="video/mp4">
     </video>
     <div class="ws-dark"></div>
 
@@ -177,9 +186,14 @@
   <!-- ═══ HERO ═══ -->
   <section class="hero" id="inicio">
     <video class="hero-video" autoplay muted loop playsinline preload="auto">
-      <source src="assets/video/final.mov" type="video/mp4">
+      <source src="assets/video/final_hq.mp4" type="video/mp4">
+      <source src="assets/video/final.mp4" type="video/mp4">
     </video>
     <div class="hero-overlay"></div>
+    <div class="hero-vignette"></div>
+    <div class="hero-sweep"></div>
+    <div class="hero-glow-left"></div>
+    <div class="hero-glow-right"></div>
 
     <!-- Badge derecho -->
     <div class="badge-right" id="badgeRight">
@@ -223,11 +237,6 @@
           CONOCER SERVICIOS
         </button>
       </div>
-    </div>
-
-    <!-- Holograma -->
-    <div class="hero-holo">
-      <img src="assets/images/10_holo_center.png" alt="">
     </div>
 
     <!-- Scroll hint -->
