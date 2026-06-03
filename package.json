@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "start": "npx serve -l 4000"
+  },
+  "dependencies": {
+    "motion": "^12.40.0"
+  }
+}

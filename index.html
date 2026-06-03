@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Dental — El Futuro de Tu Sonrisa, Hoy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       BIENVENIDA PREMIUM
+  ═══════════════════════════════════════════ -->
+  <div id="ws" class="ws" role="dialog" aria-modal="true" aria-label="Bienvenida Clínica Dental">
+
+    <!-- Video real de dientes, borroso como fondo -->
+    <video class="ws-video" autoplay muted loop playsinline>
+      <source src="assets/video/dientes.mp4" type="video/mp4">
+    </video>
+    <div class="ws-dark"></div>
+
+    <!-- Partículas de luz -->
+    <div class="ws-particles" aria-hidden="true">
+      <span></span><span></span><span></span>
+      <span></span><span></span><span></span>
+      <span></span><span></span>
+    </div>
+
+    <!-- Marco de esquinas premium -->
+    <div class="ws-frame" aria-hidden="true">
+      <div class="ws-c ws-c-tl"></div>
+      <div class="ws-c ws-c-tr"></div>
+      <div class="ws-c ws-c-bl"></div>
+      <div class="ws-c ws-c-br"></div>
+    </div>
+
+    <!-- Contenido central -->
+    <div class="ws-body">
+
+      <!-- Logo -->
+      <div class="ws-logo-wrap" id="wsLogo">
+        <div class="ws-ring r1"></div>
+        <div class="ws-ring r2"></div>
+        <div class="ws-ring r3"></div>
+        <div class="ws-icon-bg"></div>
+        <svg class="ws-tooth" viewBox="0 0 46 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="tg" x1="0" y1="0" x2="46" y2="68" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#00F0E0"/>
+              <stop offset="100%" stop-color="#009E91"/>
+            </linearGradient>
+          </defs>
+          <!-- Corona: forma anatómica de incisivo central -->
+          <path d="M 9 37
+            C 7 29 6 19 8 11
+            C 9 5 13 1 20 1
+            L 26 1
+            C 33 1 37 5 38 11
+            C 40 19 39 29 37 37
+            C 35 41 30 43 23 43
+            C 16 43 11 41 9 37 Z"
+            stroke="url(#tg)" stroke-width="2.2" fill="none"/>
+          <!-- Línea cervical (unión corona-raíz) -->
+          <path d="M 9 37 Q 23 46 37 37"
+            stroke="url(#tg)" stroke-width="1.2" opacity="0.45" fill="none"/>
+          <!-- Raíz: única, se afila hacia el ápice -->
+          <path d="M 13 42
+            C 12 50 11 57 15 62
+            C 17 65 20 67 23 67
+            C 26 67 29 65 31 62
+            C 35 57 34 50 33 42"
+            stroke="url(#tg)" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          <!-- Resalte de esmalte (detalle interior izquierdo) -->
+          <path d="M 16 7 C 14 15 14 26 16 35"
+            stroke="url(#tg)" stroke-width="1" opacity="0.3" stroke-linecap="round" fill="none"/>
+          <!-- Borde incisal con mamelones (extremo inferior de la corona) -->
+          <path d="M 14 42 Q 18 44 23 43 Q 28 44 32 42"
+            stroke="url(#tg)" stroke-width="1" opacity="0.4" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- Línea decorativa superior -->
+      <div class="ws-line" id="wsLineTop" aria-hidden="true">
+        <span class="ws-line-bar"></span>
+        <span class="ws-line-diamond">◆</span>
+        <span class="ws-line-bar"></span>
+      </div>
+
+      <!-- Texto bienvenida -->
+      <p class="ws-bienvenido" id="wsBienvenido">BIENVENIDO A</p>
+
+      <!-- Nombre de la clínica -->
+      <div class="ws-brand" id="wsBrand">
+        <span class="ws-brand-clinica">CLÍNICA</span>
+        <span class="ws-brand-dental">DENTAL</span>
+      </div>
+
+      <!-- Tagline -->
+      <p class="ws-tagline" id="wsTagline">El Futuro de Tu Sonrisa, Hoy</p>
+
+      <!-- Pillares -->
+      <div class="ws-pillars" id="wsPillars">
+        <span>Tecnología</span>
+        <span class="ws-dot">·</span>
+        <span>Precisión</span>
+        <span class="ws-dot">·</span>
+        <span>Confianza</span>
+      </div>
+
+      <!-- Línea decorativa inferior -->
+      <div class="ws-line" id="wsLineBot" aria-hidden="true">
+        <span class="ws-line-bar"></span>
+        <span class="ws-line-diamond">◆</span>
+        <span class="ws-line-bar"></span>
+      </div>
+
+      <!-- Botón entrar -->
+      <button class="ws-enter" id="wsEnter">
+        <span class="ws-enter-text">ENTRAR AL SITIO</span>
+        <svg class="ws-enter-arrow" viewBox="0 0 20 20" fill="none" width="16" height="16">
+          <path d="M4 10H16M11 5L16 10L11 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="ws-enter-glow"></span>
+      </button>
+
+      <p class="ws-hint" id="wsHint">Tecnología avanzada para tu sonrisa</p>
+
+    </div>
+  </div>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <svg viewBox="0 0 46 68" fill="none" xmlns="http://www.w3.org/2000/svg" width="28" height="42">
+          <!-- Corona anatómica -->
+          <path d="M 9 37 C 7 29 6 19 8 11 C 9 5 13 1 20 1 L 26 1 C 33 1 37 5 38 11 C 40 19 39 29 37 37 C 35 41 30 43 23 43 C 16 43 11 41 9 37 Z"
+            stroke="#00C5B5" stroke-width="2.2" fill="none"/>
+          <!-- Línea cervical -->
+          <path d="M 9 37 Q 23 46 37 37" stroke="#00C5B5" stroke-width="1.2" opacity="0.45" fill="none"/>
+          <!-- Raíz -->
+          <path d="M 13 42 C 12 50 11 57 15 62 C 17 65 20 67 23 67 C 26 67 29 65 31 62 C 35 57 34 50 33 42"
+            stroke="#00C5B5" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          <!-- Detalle esmalte -->
+          <path d="M 16 7 C 14 15 14 26 16 35" stroke="#00C5B5" stroke-width="1" opacity="0.3" stroke-linecap="round" fill="none"/>
+        </svg>
+        <div>
+          <span class="nav-brand">CLÍNICA DENTAL</span>
+          <span class="nav-sub">Tecnología avanzada para tu sonrisa</span>
+        </div>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-a active" data-section="inicio">INICIO</a></li>
+        <li><a href="#servicios" class="nav-a" data-section="servicios">SERVICIOS</a></li>
+        <li><a href="#tecnologia" class="nav-a" data-section="tecnologia">TECNOLOGÍA</a></li>
+        <li><a href="#equipo" class="nav-a" data-section="equipo">EQUIPO</a></li>
+        <li><a href="#nosotros" class="nav-a" data-section="nosotros">NOSOTROS</a></li>
+        <li><a href="#contacto" class="nav-a" data-section="contacto">CONTACTO</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button class="btn-nav-cita">
+          <svg viewBox="0 0 20 20" fill="none" width="15" height="15"><rect x="2" y="3" width="16" height="15" rx="2" stroke="white" stroke-width="1.8"/><path d="M2 8H18" stroke="white" stroke-width="1.8"/><path d="M6.5 1V4.5M13.5 1V4.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+          AGENDAR CITA
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="inicio">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto">
+      <source src="assets/video/final.mov" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+
+    <!-- Badge derecho -->
+    <div class="badge-right" id="badgeRight">
+      <p class="badge-r-title">TECNOLOGÍA AVANZADA</p>
+      <ul class="badge-r-list">
+        <li>
+          <svg viewBox="0 0 22 22" fill="none" width="18" height="18"><path d="M11 2C7.5 2 5 5 5 8.5C5 12 7 13.5 8 15H14C15 13.5 17 12 17 8.5C17 5 14.5 2 11 2Z" stroke="#00C5B5" stroke-width="1.6"/><path d="M8 15V17C8 18 8.9 18.8 10 18.8H12C13.1 18.8 14 18 14 17V15" stroke="#00C5B5" stroke-width="1.6"/></svg>
+          Escáner 3D
+        </li>
+        <li>
+          <svg viewBox="0 0 22 22" fill="none" width="18" height="18"><rect x="2" y="2" width="18" height="18" rx="2" stroke="#00C5B5" stroke-width="1.6"/><path d="M6 8H16M6 11H16M6 14H12" stroke="#00C5B5" stroke-width="1.4" stroke-linecap="round"/></svg>
+          Radiografías Digitales
+        </li>
+        <li>
+          <svg viewBox="0 0 22 22" fill="none" width="18" height="18"><path d="M11 2C7.5 2 5 5 5 8.5C5 12 7 13.5 8 15H14C15 13.5 17 12 17 8.5C17 5 14.5 2 11 2Z" stroke="#00C5B5" stroke-width="1.6"/><circle cx="11" cy="8.5" r="2" stroke="#00C5B5" stroke-width="1.4"/></svg>
+          Diseño de Sonrisa con IA
+        </li>
+        <li>
+          <svg viewBox="0 0 22 22" fill="none" width="18" height="18"><rect x="3" y="2" width="16" height="18" rx="2" stroke="#00C5B5" stroke-width="1.6"/><path d="M7 7H15M7 11H15M7 15H11" stroke="#00C5B5" stroke-width="1.4" stroke-linecap="round"/></svg>
+          Impresión 3D
+        </li>
+      </ul>
+    </div>
+
+    <!-- Contenido central -->
+    <div class="hero-content" id="heroContent">
+      <p class="hero-bienvenido">BIENVENIDO A</p>
+      <h1 class="hero-h1">
+        <span class="h1-clinica">CLÍNICA</span>
+        <span class="h1-dental">DENTAL</span>
+      </h1>
+      <p class="hero-futuro">EL FUTURO DE TU SONRISA, HOY</p>
+      <p class="hero-tags">TECNOLOGÍA &nbsp;·&nbsp; PRECISIÓN &nbsp;·&nbsp; CONFIANZA</p>
+      <div class="hero-btns">
+        <button class="btn-hero-primary" id="btnAgendarHero">
+          <svg viewBox="0 0 20 20" fill="none" width="16" height="16"><rect x="2" y="3" width="16" height="15" rx="2" stroke="white" stroke-width="1.8"/><path d="M2 8H18M6.5 1V4.5M13.5 1V4.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+          AGENDAR CITA
+        </button>
+        <button class="btn-hero-outline" id="btnServiciosHero">
+          <svg viewBox="0 0 22 22" fill="none" width="16" height="16"><path d="M11 2C7.5 2 5 5 5 8.5C5 12 7 13.5 8 15H14C15 13.5 17 12 17 8.5C17 5 14.5 2 11 2Z" stroke="#00C5B5" stroke-width="2"/><path d="M8 15V17C8 18 8.9 18.8 10 18.8H12C13.1 18.8 14 18 14 17V15" stroke="#00C5B5" stroke-width="2"/></svg>
+          CONOCER SERVICIOS
+        </button>
+      </div>
+    </div>
+
+    <!-- Holograma -->
+    <div class="hero-holo">
+      <img src="assets/images/10_holo_center.png" alt="">
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="hero-scroll">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <p>DESLIZA PARA EXPLORAR</p>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICIOS ═══ -->
+  <section class="section servicios-section" id="servicios">
+    <div class="section-head">
+      <span class="s-line"></span>
+      <h2 class="s-title">NUESTROS SERVICIOS</h2>
+      <span class="s-line"></span>
+    </div>
+    <div class="servicios-grid">
+
+      <div class="srv-card">
+        <div class="srv-icon">
+          <svg viewBox="0 0 56 56" fill="none" width="52" height="52">
+            <rect x="8" y="20" width="40" height="16" rx="4" stroke="#00C5B5" stroke-width="2"/>
+            <line x1="15" y1="20" x2="15" y2="36" stroke="#00C5B5" stroke-width="1.8"/>
+            <line x1="22" y1="20" x2="22" y2="36" stroke="#00C5B5" stroke-width="1.8"/>
+            <line x1="28" y1="20" x2="28" y2="36" stroke="#00C5B5" stroke-width="1.8"/>
+            <line x1="34" y1="20" x2="34" y2="36" stroke="#00C5B5" stroke-width="1.8"/>
+            <line x1="41" y1="20" x2="41" y2="36" stroke="#00C5B5" stroke-width="1.8"/>
+            <path d="M12 16 Q28 8 44 16" stroke="#00C5B5" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+            <path d="M12 40 Q28 48 44 40" stroke="#00C5B5" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Ortodoncia</h3>
+        <p>Corrige tu sonrisa con tecnología avanzada.</p>
+        <a href="#" class="srv-arrow">→</a>
+      </div>
+
+      <div class="srv-card">
+        <div class="srv-icon">
+          <svg viewBox="0 0 56 56" fill="none" width="52" height="52">
+            <path d="M12 28 Q17 16 28 19 Q39 16 44 28 Q39 42 28 45 Q17 42 12 28Z" stroke="#00C5B5" stroke-width="2" fill="none"/>
+            <path d="M19 28 Q23 23 28 25 Q33 23 37 28" stroke="#00C5B5" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Diseño de Sonrisa</h3>
+        <p>Transformamos tu sonrisa con precisión digital.</p>
+        <a href="#" class="srv-arrow">→</a>
+      </div>
+
+      <div class="srv-card">
+        <div class="srv-icon">
+          <svg viewBox="0 0 56 56" fill="none" width="52" height="52">
+            <path d="M20 9C16 9 12 13 12 18C12 22 14 24 15 26H41C42 24 44 22 44 18C44 13 40 9 36 9C33 9 30.5 11 28 11C25.5 11 23 9 20 9Z" stroke="#00C5B5" stroke-width="2" fill="none"/>
+            <path d="M15 26V32C15 33.1 16 34 17 34H39C40 34 41 33.1 41 32V26" stroke="#00C5B5" stroke-width="2"/>
+            <path d="M38 13 L43 9 M43 9 L47 11 M43 9 V5" stroke="#00C5B5" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Limpieza Dental</h3>
+        <p>Prevención y cuidado para tu salud bucal.</p>
+        <a href="#" class="srv-arrow">→</a>
+      </div>
+
+      <div class="srv-card">
+        <div class="srv-icon">
+          <svg viewBox="0 0 56 56" fill="none" width="52" height="52">
+            <path d="M20 9C16 9 12 13 12 18C12 22 14 24 15 26H41C42 24 44 22 44 18C44 13 40 9 36 9C33 9 30.5 11 28 11C25.5 11 23 9 20 9Z" stroke="#00C5B5" stroke-width="2" fill="none"/>
+            <path d="M28 26V32" stroke="#00C5B5" stroke-width="2" stroke-linecap="round"/>
+            <rect x="24" y="32" width="8" height="16" rx="4" stroke="#00C5B5" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>Implantes Dentales</h3>
+        <p>Reemplaza tus piezas con resultados naturales.</p>
+        <a href="#" class="srv-arrow">→</a>
+      </div>
+
+      <div class="srv-card">
+        <div class="srv-icon">
+          <svg viewBox="0 0 56 56" fill="none" width="52" height="52">
+            <path d="M20 9C16 9 12 13 12 18C12 22 14 24 15 26H41C42 24 44 22 44 18C44 13 40 9 36 9C33 9 30.5 11 28 11C25.5 11 23 9 20 9Z" stroke="#00C5B5" stroke-width="2" fill="none"/>
+            <path d="M23 26C23 32 25.5 39 28 44C30.5 39 33 32 33 26" stroke="#00C5B5" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M28 44V49" stroke="#00C5B5" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Endodoncia</h3>
+        <p>Tratamientos de conducto sin dolor y seguros.</p>
+        <a href="#" class="srv-arrow">→</a>
+      </div>
+
+      <div class="srv-card">
+        <div class="srv-icon">
+          <svg viewBox="0 0 56 56" fill="none" width="52" height="52">
+            <circle cx="20" cy="20" r="8" stroke="#00C5B5" stroke-width="2"/>
+            <circle cx="36" cy="20" r="8" stroke="#00C5B5" stroke-width="2"/>
+            <circle cx="28" cy="36" r="8" stroke="#00C5B5" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>Odontología General</h3>
+        <p>Cuidado integral para toda la familia.</p>
+        <a href="#" class="srv-arrow">→</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ AGENDA TU CITA ═══ -->
+  <section class="section agenda-section" id="agenda">
+    <div class="agenda-wrap">
+
+      <!-- Pasos -->
+      <div class="agenda-steps">
+        <h2 class="agenda-title">AGENDA TU CITA</h2>
+        <p class="agenda-sub">Rápido, fácil y seguro</p>
+        <ul class="steps">
+          <li class="step step-active"><span class="step-n">1</span><span class="step-label">Selecciona servicio</span></li>
+          <li class="step"><span class="step-n">2</span><span class="step-label">Elige fecha y hora</span></li>
+          <li class="step"><span class="step-n">3</span><span class="step-label">Selecciona doctor</span></li>
+          <li class="step"><span class="step-n">4</span><span class="step-label">Confirma tu cita</span></li>
+        </ul>
+      </div>
+
+      <!-- Formulario -->
+      <div class="agenda-form">
+        <div class="form-grp">
+          <label class="form-lbl">Servicio</label>
+          <div class="sel-wrap">
+            <select class="f-select">
+              <option>Limpieza Dental</option>
+              <option>Ortodoncia</option>
+              <option>Implantes Dentales</option>
+              <option>Diseño de Sonrisa</option>
+              <option>Endodoncia</option>
+              <option>Odontología General</option>
+            </select>
+            <svg class="sel-chev" viewBox="0 0 20 20" fill="none" width="16" height="16"><path d="M5 8L10 13L15 8" stroke="#888" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+        <div class="form-row2">
+          <div class="form-grp">
+            <label class="form-lbl">Fecha</label>
+            <div class="inp-wrap">
+              <input type="text" class="f-input" value="10 / 06 / 2026">
+              <svg viewBox="0 0 20 20" fill="none" width="16" height="16"><rect x="2" y="3" width="16" height="15" rx="2" stroke="#aaa" stroke-width="1.5"/><path d="M2 8H18M6.5 1V4.5M13.5 1V4.5" stroke="#aaa" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </div>
+          <div class="form-grp">
+            <label class="form-lbl">Hora</label>
+            <div class="inp-wrap">
+              <input type="text" class="f-input" value="10:00 AM">
+              <svg viewBox="0 0 20 20" fill="none" width="16" height="16"><circle cx="10" cy="10" r="8" stroke="#aaa" stroke-width="1.5"/><path d="M10 6V10L13 13" stroke="#aaa" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="form-grp">
+          <label class="form-lbl">Doctor</label>
+          <div class="sel-wrap">
+            <select class="f-select">
+              <option>Dra. María Fernández</option>
+              <option>Dr. Carlos López</option>
+              <option>Dra. Ana García</option>
+            </select>
+            <svg class="sel-chev" viewBox="0 0 20 20" fill="none" width="16" height="16"><path d="M5 8L10 13L15 8" stroke="#888" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+        <button class="btn-confirmar">CONFIRMAR CITA</button>
+      </div>
+
+      <!-- Calendario -->
+      <div class="agenda-cal">
+        <div class="cal-head">
+          <button class="cal-nav" id="calPrev">&#8249;</button>
+          <span class="cal-month-lbl" id="calMonthLabel">Junio 2026</span>
+          <button class="cal-nav" id="calNext">&#8250;</button>
+        </div>
+        <div class="cal-grid" id="calGrid">
+          <div class="cal-dn">D</div><div class="cal-dn">L</div><div class="cal-dn">M</div>
+          <div class="cal-dn">M</div><div class="cal-dn">J</div><div class="cal-dn">V</div><div class="cal-dn">S</div>
+          <!-- Days filled by JS -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ TECNOLOGÍA ═══ -->
+  <section class="section tech-section" id="tecnologia">
+    <div class="section-head">
+      <span class="s-line"></span>
+      <h2 class="s-title">TECNOLOGÍA DE ÚLTIMA GENERACIÓN</h2>
+      <span class="s-line"></span>
+    </div>
+    <div class="tech-slider-wrap">
+      <button class="slider-arrow left" id="techPrev">&#8249;</button>
+      <div class="tech-track" id="techTrack">
+        <div class="tech-card">
+          <div class="tech-img"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=380&h=220&fit=crop&auto=format" alt="Escáner Intraoral 3D" loading="lazy"></div>
+          <h3>Escáner Intraoral 3D</h3>
+          <p>Imágenes digitales precisas sin moldes incómodos.</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-img"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=380&h=220&fit=crop&auto=format" alt="Radiografías Digitales" loading="lazy"></div>
+          <h3>Radiografías Digitales</h3>
+          <p>Diagnósticos más rápidos con menor radiación.</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-img"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=380&h=220&fit=crop&auto=format" alt="Diseño de Sonrisa con IA" loading="lazy"></div>
+          <h3>Diseño de Sonrisa con IA</h3>
+          <p>Visualiza tu nueva sonrisa antes del tratamiento.</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-img"><img src="https://images.unsplash.com/photo-1612820850878-f52f1e8e20d9?w=380&h=220&fit=crop&auto=format" alt="Impresión 3D Dental" loading="lazy"></div>
+          <h3>Impresión 3D Dental</h3>
+          <p>Prótesis e implantes con máxima precisión.</p>
+        </div>
+      </div>
+      <button class="slider-arrow right" id="techNext">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- ═══ POR QUÉ + EQUIPO + TESTIMONIOS ═══ -->
+  <section class="section bottom-trio" id="nosotros">
+    <div class="trio-grid">
+
+      <!-- Por qué elegirnos -->
+      <div class="porque-col">
+        <h2 class="porque-title">¿POR QUÉ ELEGIRNOS?</h2>
+        <ul class="porque-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" width="22" height="22"><path d="M12 2L3 6.5V12C3 16.8 7 21 12 22.5C17 21 21 16.8 21 12V6.5L12 2Z" stroke="#00C5B5" stroke-width="2" fill="none"/></svg>
+            Tecnología de vanguardia
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" width="22" height="22"><circle cx="9" cy="7" r="3.5" stroke="#00C5B5" stroke-width="2"/><circle cx="16" cy="7" r="3.5" stroke="#00C5B5" stroke-width="2"/><path d="M2 20C2 17 5 15 9 15H15C19 15 22 17 22 20" stroke="#00C5B5" stroke-width="2" stroke-linecap="round"/></svg>
+            Profesionales especializados
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" width="22" height="22"><path d="M12 21C12 21 4 15.5 4 9.5C4 6.5 6.5 4 9.5 4C11 4 12.3 4.7 12 5C11.7 4.7 13 4 14.5 4C17.5 4 20 6.5 20 9.5C20 15.5 12 21 12 21Z" stroke="#00C5B5" stroke-width="2" fill="none"/></svg>
+            Atención personalizada
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" width="22" height="22"><path d="M9 12L11 14L15 10" stroke="#00C5B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="#00C5B5" stroke-width="2"/></svg>
+            Seguridad y confianza
+          </li>
+        </ul>
+      </div>
+
+      <!-- Equipo -->
+      <div class="equipo-col" id="equipo">
+        <h2 class="equipo-title">NUESTRO EQUIPO</h2>
+        <div class="equipo-photo">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=520&h=320&fit=crop&auto=format" alt="Nuestro Equipo Médico" loading="lazy">
+        </div>
+        <button class="btn-equipo">CONOCE A NUESTROS ESPECIALISTAS</button>
+      </div>
+
+      <!-- Testimonios -->
+      <div class="testimonios-col">
+        <h2 class="test-title">TESTIMONIOS</h2>
+        <div class="test-card">
+          <div class="test-quote">"</div>
+          <p class="test-text">Excelente atención, muy profesionales y tecnología de punta. ¡Superó mis expectativas!</p>
+          <div class="test-author">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=50&h=50&fit=crop&auto=format&faces=true" alt="María Fernanda R." class="test-avatar" loading="lazy">
+            <div>
+              <p class="test-name">María Fernanda R.</p>
+              <div class="test-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="test-dots">
+          <span class="tdot active"></span>
+          <span class="tdot"></span>
+          <span class="tdot"></span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer" id="contacto">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <svg viewBox="0 0 46 68" fill="none" width="22" height="34">
+          <path d="M 9 37 C 7 29 6 19 8 11 C 9 5 13 1 20 1 L 26 1 C 33 1 37 5 38 11 C 40 19 39 29 37 37 C 35 41 30 43 23 43 C 16 43 11 41 9 37 Z" stroke="#00C5B5" stroke-width="2.2" fill="none"/>
+          <path d="M 9 37 Q 23 46 37 37" stroke="#00C5B5" stroke-width="1.2" opacity="0.45" fill="none"/>
+          <path d="M 13 42 C 12 50 11 57 15 62 C 17 65 20 67 23 67 C 26 67 29 65 31 62 C 35 57 34 50 33 42" stroke="#00C5B5" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <div>
+          <p class="footer-brand">CLÍNICA DENTAL</p>
+          <p class="footer-mission">Tu sonrisa, nuestra misión</p>
+        </div>
+      </div>
+
+      <div class="footer-contacts">
+        <div class="fc-item">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M17.5 3C16 3 10 3 6 3C4.3 3 3 4.3 3 6V18C3 19.7 4.3 21 6 21H18C19.7 21 21 19.7 21 18C21 15 21 9 21 7.5C21 5 19 3 17.5 3Z" stroke="#00C5B5" stroke-width="1.6"/><path d="M8 11.5C8 10.1 9.1 9 10.5 9C11.3 9 12 9.4 12.5 10C13 9.4 13.7 9 14.5 9C15.9 9 17 10.1 17 11.5C17 13.5 12.5 17 12.5 17C12.5 17 8 13.5 8 11.5Z" stroke="#00C5B5" stroke-width="1.4" fill="none"/></svg>
+          <div><span class="fc-lbl">WhatsApp</span><span class="fc-val">55 1234 5678</span></div>
+        </div>
+        <div class="fc-item">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M6.6 10.8C7.8 13.2 9.8 15.2 12.2 16.4L14 14.6C14.2 14.4 14.6 14.4 14.8 14.6C15.8 15 16.8 15.2 18 15.2C18.4 15.2 18.8 15.6 18.8 16V18C18.8 18.4 18.4 18.8 18 18.8C9.8 18.8 3.2 12.2 3.2 4C3.2 3.6 3.6 3.2 4 3.2H6C6.4 3.2 6.8 3.6 6.8 4C6.8 5.2 7 6.2 7.4 7.2C7.4 7.4 7.4 7.8 7.2 8L5.4 9.8C5.8 10.2 6.2 10.5 6.6 10.8Z" stroke="#00C5B5" stroke-width="1.6" fill="none"/></svg>
+          <div><span class="fc-lbl">Teléfono</span><span class="fc-val">55 8765 4321</span></div>
+        </div>
+        <div class="fc-item">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M12 2C8.7 2 6 4.7 6 8C6 13 12 22 12 22C12 22 18 13 18 8C18 4.7 15.3 2 12 2ZM12 11C10.3 11 9 9.7 9 8C9 6.3 10.3 5 12 5C13.7 5 15 6.3 15 8C15 9.7 13.7 11 12 11Z" stroke="#00C5B5" stroke-width="1.6" fill="none"/></svg>
+          <div><span class="fc-lbl">Ubicación</span><span class="fc-val">Av. Principal 123, CDMX</span></div>
+        </div>
+        <div class="fc-item">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><rect x="2" y="4" width="20" height="16" rx="2" stroke="#00C5B5" stroke-width="1.6"/><path d="M22 6L12 13L2 6" stroke="#00C5B5" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <div><span class="fc-lbl">Email</span><span class="fc-val">hola@clinicadental.mx</span></div>
+        </div>
+      </div>
+
+      <div class="footer-social">
+        <p class="social-lbl">SÍGUENOS</p>
+        <div class="social-icons">
+          <a href="#" class="s-icon" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M18 2H15C13.7 2 12.4 2.5 11.5 3.5C10.5 4.4 10 5.7 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.7 14.1 6.4 14.3 6.2C14.5 6 14.7 5.9 15 5.9H18V2Z" stroke="#00C5B5" stroke-width="1.6" fill="none"/></svg>
+          </a>
+          <a href="#" class="s-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#00C5B5" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="#00C5B5" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="#00C5B5"/></svg>
+          </a>
+          <a href="#" class="s-icon" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3Z" stroke="#00C5B5" stroke-width="1.6"/><path d="M10 12C10 10.9 10.9 10 12 10V17C12 18.1 11.1 19 10 19C8.9 19 8 18.1 8 17C8 15.9 8.9 15 10 15" stroke="#00C5B5" stroke-width="1.4" fill="none"/><path d="M12 10C12 10 14 10 15 8" stroke="#00C5B5" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#" class="s-icon" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M22 8C22 8 21.7 6 20.9 5.2C19.9 4.1 18.8 4.1 18.2 4C15.3 3.8 11 3.8 11 3.8C11 3.8 6.7 3.8 3.8 4C3.2 4.1 2.1 4.1 1.1 5.2C0.3 6 0 8 0 8C0 8 -0.3 10.3 -0.3 12.7V14.8C-0.3 17.2 0 19.5 0 19.5C0 19.5 0.3 21.5 1.1 22.3C2.1 23.4 3.4 23.4 4.1 23.5C6.4 23.7 11 23.8 11 23.8C11 23.8 15.3 23.8 18.2 23.6C18.8 23.5 19.9 23.5 20.9 22.4C21.7 21.6 22 19.6 22 19.6C22 19.6 22.3 17.3 22.3 14.9V12.8C22.3 10.4 22 8 22 8Z" stroke="#00C5B5" stroke-width="1.4" fill="none"/><path d="M9 15V9L15 12L9 15Z" stroke="#00C5B5" stroke-width="1.4" fill="none"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="welcome.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
