@@ -185,7 +185,7 @@
 
   <!-- ═══ HERO ═══ -->
   <section class="hero" id="inicio">
-    <video class="hero-video" autoplay muted loop playsinline preload="auto">
+    <video class="hero-video" id="heroVideo" muted loop playsinline preload="none">
       <source src="assets/video/final_hq.mp4" type="video/mp4">
       <source src="assets/video/final.mp4" type="video/mp4">
     </video>
@@ -351,7 +351,7 @@
         <h2 class="agenda-title">AGENDA TU CITA</h2>
         <p class="agenda-sub">Rápido, fácil y seguro</p>
         <ul class="steps">
-          <li class="step step-active"><span class="step-n">1</span><span class="step-label">Selecciona servicio</span></li>
+          <li class="step"><span class="step-n">1</span><span class="step-label">Selecciona servicio</span></li>
           <li class="step"><span class="step-n">2</span><span class="step-label">Elige fecha y hora</span></li>
           <li class="step"><span class="step-n">3</span><span class="step-label">Selecciona doctor</span></li>
           <li class="step"><span class="step-n">4</span><span class="step-label">Confirma tu cita</span></li>
@@ -361,9 +361,32 @@
       <!-- Formulario -->
       <div class="agenda-form">
         <div class="form-grp">
+          <label class="form-lbl">Nombre del Paciente</label>
+          <div class="inp-wrap">
+            <input type="text" id="f-nombre" class="f-input" placeholder="Nombre completo">
+            <svg viewBox="0 0 20 20" fill="none" width="16" height="16"><circle cx="10" cy="6" r="3.5" stroke="#aaa" stroke-width="1.5"/><path d="M3 18c0-3.3 3.1-5.5 7-5.5s7 2.2 7 5.5" stroke="#aaa" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+        <div class="form-row2">
+          <div class="form-grp">
+            <label class="form-lbl">Correo Electrónico</label>
+            <div class="inp-wrap">
+              <input type="email" id="f-email" class="f-input" placeholder="correo@ejemplo.com">
+              <svg viewBox="0 0 20 20" fill="none" width="16" height="16"><rect x="2" y="4" width="16" height="12" rx="2" stroke="#aaa" stroke-width="1.5"/><path d="M2 6l8 5 8-5" stroke="#aaa" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </div>
+          <div class="form-grp">
+            <label class="form-lbl">Teléfono</label>
+            <div class="inp-wrap">
+              <input type="text" id="f-telefono" class="f-input" placeholder="55 1234 5678">
+              <svg viewBox="0 0 20 20" fill="none" width="16" height="16"><path d="M5.4 9.2C6.4 11.2 8 12.8 10 13.8l1.4-1.4c.2-.2.5-.2.7-.1.8.3 1.7.5 2.6.5.4 0 .7.3.7.7V15c0 .4-.3.7-.7.7A13 13 0 013.3 5c0-.4.3-.7.7-.7H5.7c.4 0 .7.3.7.7 0 .9.2 1.8.5 2.6.1.2.1.5-.1.7L5.4 9.2Z" stroke="#aaa" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="form-grp">
           <label class="form-lbl">Servicio</label>
           <div class="sel-wrap">
-            <select class="f-select">
+            <select id="f-servicio" class="f-select">
               <option>Limpieza Dental</option>
               <option>Ortodoncia</option>
               <option>Implantes Dentales</option>
@@ -378,22 +401,44 @@
           <div class="form-grp">
             <label class="form-lbl">Fecha</label>
             <div class="inp-wrap">
-              <input type="text" class="f-input" value="10 / 06 / 2026">
+              <input type="text" id="f-fecha" class="f-input" value="10 / 06 / 2026">
               <svg viewBox="0 0 20 20" fill="none" width="16" height="16"><rect x="2" y="3" width="16" height="15" rx="2" stroke="#aaa" stroke-width="1.5"/><path d="M2 8H18M6.5 1V4.5M13.5 1V4.5" stroke="#aaa" stroke-width="1.5" stroke-linecap="round"/></svg>
             </div>
           </div>
           <div class="form-grp">
             <label class="form-lbl">Hora</label>
-            <div class="inp-wrap">
-              <input type="text" class="f-input" value="10:00 AM">
-              <svg viewBox="0 0 20 20" fill="none" width="16" height="16"><circle cx="10" cy="10" r="8" stroke="#aaa" stroke-width="1.5"/><path d="M10 6V10L13 13" stroke="#aaa" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <div class="sel-wrap">
+              <select id="f-hora" class="f-select">
+                <option value="09:00">9:00 AM</option>
+                <option value="09:30">9:30 AM</option>
+                <option value="10:00" selected>10:00 AM</option>
+                <option value="10:30">10:30 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="11:30">11:30 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="12:30">12:30 PM</option>
+                <option value="13:00">1:00 PM</option>
+                <option value="13:30">1:30 PM</option>
+                <option value="14:00">2:00 PM</option>
+                <option value="14:30">2:30 PM</option>
+                <option value="15:00">3:00 PM</option>
+                <option value="15:30">3:30 PM</option>
+                <option value="16:00">4:00 PM</option>
+                <option value="16:30">4:30 PM</option>
+                <option value="17:00">5:00 PM</option>
+                <option value="17:30">5:30 PM</option>
+                <option value="18:00">6:00 PM</option>
+                <option value="18:30">6:30 PM</option>
+                <option value="19:00">7:00 PM</option>
+              </select>
+              <svg class="sel-chev" viewBox="0 0 20 20" fill="none" width="16" height="16"><path d="M5 8L10 13L15 8" stroke="#888" stroke-width="1.8" stroke-linecap="round"/></svg>
             </div>
           </div>
         </div>
         <div class="form-grp">
           <label class="form-lbl">Doctor</label>
           <div class="sel-wrap">
-            <select class="f-select">
+            <select id="f-doctor" class="f-select">
               <option>Dra. María Fernández</option>
               <option>Dr. Carlos López</option>
               <option>Dra. Ana García</option>
@@ -570,7 +615,9 @@
     </div>
   </footer>
 
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
   <script type="module" src="welcome.js"></script>
   <script type="module" src="main.js"></script>
+  <script type="module" src="agenda.js"></script>
 </body>
 </html>

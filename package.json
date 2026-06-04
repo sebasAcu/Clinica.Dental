@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "start": "npx serve -l 4000"
+    "start": "npx serve -l tcp://0.0.0.0:3000"
   },
   "dependencies": {
     "motion": "^12.40.0"

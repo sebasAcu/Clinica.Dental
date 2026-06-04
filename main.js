@@ -154,10 +154,11 @@ function buildCalendar() {
       document.querySelectorAll(".cal-day.active").forEach(c => c.classList.remove("active"));
       cell.classList.add("active");
       selectedDay = d;
-      const dateInput = document.querySelector(".f-input");
+      const dateInput = document.getElementById("f-fecha");
       if (dateInput) {
         dateInput.value = `${String(d).padStart(2,"0")} / ${String(calMonth+1).padStart(2,"0")} / ${calYear}`;
       }
+      document.dispatchEvent(new CustomEvent("dateSelected"));
     });
 
     grid.appendChild(cell);
@@ -173,13 +174,4 @@ document.getElementById("calNext")?.addEventListener("click", () => {
 
 buildCalendar();
 
-/* ═══ CONFIRMAR CITA — feedback visual ══════════════════════════════════ */
-document.querySelector(".btn-confirmar")?.addEventListener("click", function () {
-  const orig = this.textContent;
-  this.textContent = "✓ CITA CONFIRMADA";
-  this.style.background = "#009E91";
-  setTimeout(() => {
-    this.textContent = orig;
-    this.style.background = "";
-  }, 2500);
-});
+/* Botón confirmar cita — manejado por agenda.js */
